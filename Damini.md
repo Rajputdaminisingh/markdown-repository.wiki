@@ -7,4 +7,4 @@ S.no | Name | Grande | Interest
 3 | Damini | A | Copywriting
 4 | Asu | B | Dancing
 
-## How to create a email
+## How to create an image
